@@ -1,0 +1,913 @@
+NAME,BRAND,CAPACITY,DEFROSTING_TYPE,DOORS,BEE_STARS,PRICE,ORG_PRICE,DISCOUNT,RATING,NUM_RATING,NUM_REVIEWS,COMPRESSOR,STABILIZER
+0,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+1,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+2,SAMSUNG,183.0,Direct Cool, Single Door,4.0,"16,390","22,999",28 ,4.5,579930.0,5107.0,Digital Inverter Compressor,Built-in Stabilizer
+3,SAMSUNG,183.0,Direct Cool, Single Door,4.0,"16,390","22,999",28 ,4.5,579930.0,5107.0,Digital Inverter Compressor,Built-in Stabilizer
+4,SAMSUNG,183.0,Direct Cool, Single Door,5.0,"17,490","22,999",23 ,4.5,579930.0,5107.0,Digital Inverter Compressor,Built-in Stabilizer
+5,Haier,215.0,Direct Cool, Single Door,5.0,"18,690","28,490",34 ,3.6,613.0,0.0,Normal Compressor,Built-in Stabilizer
+6,Haier,190.0,Direct Cool, Single Door,2.0,"12,990","20,790",37 ,4.3,310631.0,710.0,Normal Compressor,Built-in Stabilizer
+7,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+8,SAMSUNG,183.0,Direct Cool, Single Door,5.0,"17,490","22,999",23 ,4.5,579930.0,5107.0,Digital Inverter Compressor,Built-in Stabilizer
+9,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"19,590","25,999",24 ,4.4,415359.0,1477.0,Digital Inverter Compressor,Built-in Stabilizer
+10,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+11,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+12,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+13,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+14,SAMSUNG,183.0,Direct Cool, Single Door,5.0,"17,490","22,999",23 ,4.5,579930.0,5107.0,Digital Inverter Compressor,Built-in Stabilizer
+15,SAMSUNG,215.0,Direct Cool, Single Door,5.0,"19,990","30,999",35 ,4.4,416208.0,1313.0,Digital Inverter Compressor,Built-in Stabilizer
+16,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+17,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+18,SAMSUNG,183.0,Direct Cool, Single Door,4.0,"15,690","21,999",28 ,4.4,49641.0,677.0,Digital Inverter Compressor,Built-in Stabilizer
+19,Haier,190.0,Direct Cool, Single Door,4.0,"14,990","20,990",28 ,4.4,419363.0,1450.0,Normal Compressor,Built-in Stabilizer
+20,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+21,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+22,Haier,190.0,Direct Cool, Single Door,4.0,"15,790","23,990",34 ,4.4,419363.0,1450.0,Normal Compressor,Built-in Stabilizer
+23,Godrej,234.0,Direct Cool, Single Door,5.0,"18,790","28,290",33 ,4.2,22542.0,189.0,Inverter compressor,Built-in Stabilizer
+24,SAMSUNG,189.0,Direct Cool, Single Door,5.0,"17,990","21,999",18 ,4.5,516891.0,1133.0,Digital Inverter Compressor,Built-in Stabilizer
+25,Haier,190.0,Direct Cool, Single Door,5.0,"16,790","24,490",31 ,4.4,418526.0,1406.0,Normal Compressor,Built-in Stabilizer
+26,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+27,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+28,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"19,590","24,999",21 ,4.4,415359.0,1477.0,Digital Inverter Compressor,Built-in Stabilizer
+29,Whirlpool,184.0,Direct Cool, Single Door,3.0,"14,490","17,200",15 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+30,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+31,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+32,G,185.0,Direct Cool, Single Door,4.0,"16,490","22,499",26 ,4.4,410984.0,616.0,Smart Inverter Compressor,Built-in Stabilizer
+33,Haier,215.0,Direct Cool, Single Door,5.0,"18,990","28,090",32 ,4.4,418526.0,1406.0,Normal Compressor,Built-in Stabilizer
+34,SAMSUNG,183.0,Direct Cool, Single Door,5.0,"17,490","22,999",23 ,4.5,579930.0,5107.0,Digital Inverter Compressor,Built-in Stabilizer
+35,CANDY,240.0,Frost Free, Double Door,2.0,"18,490","26,490",30 ,4.3,33122.0,344.0,Inverter Compressor,Built-in Stabilizer
+36,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+37,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+38,Godrej,180.0,Direct Cool, Single Door,4.0,"14,990","17,990",16 ,4.4,48916.0,543.0,Fixed speed compressor,Built-in Stabilizer
+39,realme,183.0,Direct Cool, Single Door,4.0,"13,190","25,990",49 ,4.1,12631.0,330.0,Inverter Compressor,Built-in Stabilizer
+40,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+41,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+42,Voltas,183.0,Direct Cool, Single Door,3.0,"13,990","25,190",44 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+43,Godrej,183.0,Direct Cool, Single Door,3.0,"13,290","19,490",31 ,4.1,1415.0,26.0,Fixed speed compressor,Built-in Stabilizer
+44,Godrej,180.0,Direct Cool, Single Door,4.0,"14,990","21,990",31 ,4.4,48916.0,543.0,Fixed speed compressor,Built-in Stabilizer
+45,Voltas,183.0,Direct Cool, Single Door,2.0,"12,890","25,990",50 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+46,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+47,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+48,Godrej,234.0,Direct Cool, Single Door,5.0,"19,290","24,000",19 ,4.3,34924.0,412.0,Inverter Compressor,Built-in Stabilizer
+49,Whirlpool,192.0,Direct Cool, Single Door,4.0,"15,490","20,500",24 ,4.3,3147.0,10.0,Reciprocating Compressor,Built-in Stabilizer
+50,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+51,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+52,Whirlpool,207.0,Direct Cool, Single Door,5.0,"19,690","25,050",21 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+53,Voltas,183.0,Direct Cool, Single Door,3.0,"13,990","25,190",44 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+54,Whirlpool,235.0,Frost Free, Triple Door,,"26,990","34,190",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+55,Voltas,183.0,Direct Cool, Single Door,2.0,"12,890","25,990",50 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+56,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+57,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+58,Whirlpool,184.0,Direct Cool, Single Door,4.0,"16,840","20,700",18 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+59,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,000",16 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+60,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+61,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+62,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+63,CANDY,328.0,Frost Free, Double Door,3.0,"26,990","40,490",33 ,4.3,3634.0,107.0,Inverter Compressor,Built-in Stabilizer
+64,Haier,190.0,Direct Cool, Single Door,5.0,"16,890","26,590",36 ,4.4,418526.0,1406.0,Normal Compressor,Built-in Stabilizer
+65,BOSCH,207.0,Direct Cool, Single Door,3.0,"17,990","28,490",36 ,4.5,5203.0,25.0,Reciprocating Compressor,Built-in Stabilizer
+66,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+67,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+68,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+69,G,185.0,Direct Cool, Single Door,5.0,"16,990","22,499",24 ,4.6,646.0,2.0,Smart Inverter Compressor,Built-in Stabilizer
+70,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+71,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+72,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+73,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+74,Haier,165.0,Direct Cool, Single Door,1.0,"10,990","14,990",26 ,4.2,25461.0,366.0,Normal Compressor,Built-in Stabilizer
+75,SAMSUNG,256.0,Frost Free, Double Door,3.0,"29,990","44,990",33 ,4.3,34828.0,303.0,Digital Inverter Compressor,Built-in Stabilizer
+76,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+77,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+78,Whirlpool,235.0,Frost Free, Double Door,3.0,"26,290","34,800",24 ,4.1,11368.0,108.0,Inverter Compressor,Built-in Stabilizer
+79,MarQ,183.0,Direct Cool, Single Door,2.0,"11,690","19,990",41 ,4.1,16500.0,680.0,Reciprocating Compressor,Built-in Stabilizer
+80,Voltas,634.0,Frost Free,,,"63,990","1,24,990",48 ,4.3,32071.0,170.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+81,Whirlpool,236.0,Direct Cool, Single Door,5.0,"21,990","29,050",24 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+82,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+83,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+84,Whirlpool,274.0,Direct Cool, Single Door,3.0,"26,800","30,450",11 ,4.0,4266.0,17.0,Non Inverter Compressor,Built-in Stabilizer
+85,Haier,596.0,Frost Free,,,"69,990","1,21,890",42 ,4.5,52069.0,211.0,Inverter Compressor,Built-in Stabilizer
+86,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+87,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+88,MarQ,183.0,Direct Cool, Single Door,2.0,"11,690","19,990",41 ,4.1,16500.0,680.0,Reciprocating Compressor,Built-in Stabilizer
+89,G,185.0,Direct Cool, Single Door,4.0,"16,490","22,499",26 ,4.4,410984.0,616.0,Smart Inverter Compressor,Built-in Stabilizer
+90,Voltas,183.0,Direct Cool, Single Door,2.0,"12,390","24,990",50 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+91,Godrej,272.0,Frost Free, Double Door,3.0,"27,690","35,000",20 ,4.2,24503.0,306.0,Inverter Compressor,Built-in Stabilizer
+92,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+93,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+94,Godrej,436.0,Frost Free, Double Door,2.0,"42,990","67,990",36 ,4.1,11085.0,123.0,inverter compressor,Built-in Stabilizer
+95,Voltas,183.0,Direct Cool, Single Door,4.0,"14,990","25,890",42 ,4.4,46442.0,526.0,Reciprocating Compressor,Built-in Stabilizer
+96,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+97,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+98,Haier,175.0,Direct Cool, Single Door,2.0,"11,790","16,590",28 ,4.3,310631.0,710.0,Normal Compressor,Built-in Stabilizer
+99,G,398.0,Frost Free, Double Door,3.0,"45,990","60,899",24 ,4.4,422812.0,1815.0,Smart Inverter,Built-in Stabilizer
+100,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+101,CANDY,190.0,Direct Cool, Single Door,5.0,"14,690","19,490",24 ,4.3,31888.0,225.0,Inverter Compressor,Built-in Stabilizer
+102,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+103,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+104,Voltas,472.0,Frost Free,,,"49,990","84,490",40 ,4.3,32071.0,170.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+105,SAMSUNG,363.0,Frost Free, Double Door,3.0,"43,490","65,990",34 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+106,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+107,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+108,Voltas,208.0,Direct Cool, Single Door,3.0,"16,990","25,490",33 ,4.4,46442.0,526.0,Reciprocating Compressor,Built-in Stabilizer
+109,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+110,Haier,325.0,Frost Free, Double Door,3.0,"34,990","50,990",31 ,4.3,31738.0,172.0,Inverter Compressor,Built-in Stabilizer
+111,Godrej,436.0,Frost Free, Double Door,2.0,"43,990","49,990",12 ,4.1,11085.0,123.0,inverter compressor,Built-in Stabilizer
+112,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+113,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+114,Haier,240.0,Frost Free, Double Door,2.0,"20,990","29,990",30 ,4.3,34215.0,366.0,Normal Compressor,Built-in Stabilizer
+115,SAMSUNG,236.0,Frost Free, Double Door,2.0,"24,990","35,990",30 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+116,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+117,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+118,Haier,240.0,Frost Free, Double Door,3.0,"23,990","34,990",31 ,4.3,32885.0,271.0,Inverter Compressor,Built-in Stabilizer
+119,SAMSUNG,256.0,Frost Free, Double Door,3.0,"28,590","42,990",33 ,4.3,34828.0,303.0,Digital Inverter Compressor,Built-in Stabilizer
+120,CANDY,268.0,Frost Free, Double Door,2.0,"21,990","31,990",31 ,4.4,4365.0,46.0,Reciprocatory Compressor,Built-in Stabilizer
+121,Kenstar,183.0,Direct Cool, Single Door,3.0,"12,790","24,990",48 ,4.3,386.0,5.0,Reciprocating Compressor,Built-in Stabilizer
+122,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+123,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+124,Godrej,244.0,Frost Free, Double Door,2.0,"22,990","34,990",34 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+125,Whirlpool,300.0,Frost Free, Triple Door,,"32,990","45,100",26 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+126,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+127,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+128,Haier,175.0,Direct Cool, Single Door,2.0,"12,990","17,690",26 ,4.3,310631.0,710.0,Normal Compressor,Built-in Stabilizer
+129,Haier,240.0,Frost Free, Double Door,2.0,"22,790","31,490",27 ,4.3,34215.0,366.0,Normal Compressor,Built-in Stabilizer
+130,Voltas,183.0,Direct Cool, Single Door,3.0,"13,990","25,190",44 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+131,Panasonic,336.0,Frost Free, Double Door,3.0,"25,999","42,500",38 ,4.3,3476.0,66.0,Inverter Compressor,Built-in Stabilizer
+132,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+133,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+134,IFB,206.0,Direct Cool, Single Door,4.0,"13,999","22,900",38 ,4.0,496.0,4.0,Inverter Compressor,Built-in Stabilizer
+135,Whirlpool,184.0,Direct Cool, Single Door,4.0,"16,840","20,700",18 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+136,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+137,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+138,Whirlpool,207.0,Direct Cool, Single Door,3.0,"17,790","22,950",22 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+139,Haier,190.0,Direct Cool, Single Door,4.0,"15,890","26,090",39 ,4.4,419363.0,1450.0,Normal Compressor,Built-in Stabilizer
+140,IFB,241.0,Frost Free, Double Door,3.0,"24,990","37,990",34 ,4.3,355.0,3.0,Reciprocating Compressor,Built-in Stabilizer
+141,Godrej,194.0,Direct Cool, Single Door,5.0,"16,490","25,990",36 ,4.3,3463.0,28.0,Inverter compressor,Built-in Stabilizer
+142,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+143,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+144,IFB,187.0,Direct Cool, Single Door,2.0,"14,199","17,650",19 ,4.4,4475.0,40.0,Reciprocating Compressor,Built-in Stabilizer
+145,Godrej,180.0,Direct Cool, Single Door,4.0,"14,490","18,990",23 ,4.4,48916.0,543.0,Fixed speed compressor,Built-in Stabilizer
+146,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+147,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+148,SAMSUNG,192.0,Direct Cool, Single Door,3.0,"11,799","17,990",34 ,4.4,413416.0,1112.0,Digital Inverter Compressor,Built-in Stabilizer
+149,Godrej,272.0,Frost Free, Double Door,2.0,"26,490","39,990",33 ,4.1,1710.0,57.0,Inverter Compressor,Built-in Stabilizer
+150,G,185.0,Direct Cool, Single Door,4.0,"15,990","21,699",26 ,4.5,5841.0,47.0,Smart Inverter Compressor,Built-in Stabilizer
+151,SAMSUNG,183.0,Direct Cool, Single Door,2.0,"13,790","17,999",23 ,4.4,412942.0,938.0,Digital Inverter Compressor,Built-in Stabilizer
+152,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+153,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+154,Voltas,183.0,Direct Cool, Single Door,2.0,"12,390","25,190",50 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+155,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+156,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+157,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+158,Voltas,228.0,Frost Free, Double Door,3.0,"23,190","39,490",41 ,4.1,11954.0,172.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+159,Whirlpool,235.0,Frost Free, Triple Door,,"27,749","31,600",12 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+160,Whirlpool,300.0,Frost Free, Triple Door,,"32,990","36,700",10 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+161,Godrej,244.0,Frost Free, Double Door,2.0,"22,990","34,990",34 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+162,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+163,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+164,Godrej,436.0,Frost Free, Double Door,2.0,"42,990","67,990",36 ,4.1,11085.0,123.0,inverter compressor,Built-in Stabilizer
+165,iebherr,191.0,Direct Cool, Single Door,4.0,"18,990","23,990",20 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+166,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+167,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+168,Godrej,223.0,Frost Free, Double Door,3.0,"22,690","35,290",35 ,4.2,22849.0,221.0,Inverter Compressor,Built-in Stabilizer
+169,G,242.0,Frost Free, Double Door,2.0,"24,990","28,000",10 ,4.6,6103.0,6.0,Inverter Compressor,Built-in Stabilizer
+170,Godrej,472.0,Frost Free, Double Door,2.0,"49,990","74,590",32 ,4.1,11085.0,123.0,inverter compressor,Built-in Stabilizer
+171,G,264.0,Frost Free, Double Door,2.0,"27,990","38,399",27 ,4.4,422812.0,1815.0,Smart Inverter,Built-in Stabilizer
+172,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+173,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+174,IFB,243.0,Frost Free, Double Door,2.0,"22,990","32,300",28 ,4.2,2676.0,54.0,Reciprocating Compressor,Built-in Stabilizer
+175,Haier,596.0,Frost Free,,,"59,990","98,890",39 ,4.5,52069.0,211.0,Inverter Compressor,Built-in Stabilizer
+176,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+177,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+178,TOSHIBA,253.0,Frost Free, Double Door,2.0,"21,990","26,000",15 ,4.3,328.0,3.0,Inverter Compressor,Built-in Stabilizer
+179,G,242.0,Frost Free, Double Door,2.0,"24,490","31,199",21 ,4.4,41715.0,100.0,Smart Inverter Compressor,Built-in Stabilizer
+180,Kenstar,208.0,Direct Cool, Single Door,3.0,"13,990","27,990",50 ,4.1,1105.0,11.0,Inverter Compressor,Built-in Stabilizer
+181,G,210.0,Direct Cool, Single Door,5.0,"19,990","27,899",28 ,4.9,922.0,1.0,Smart Inverter Compressor,Built-in Stabilizer
+182,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+183,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+184,Haier,215.0,Direct Cool, Single Door,5.0,"18,990","28,090",32 ,4.4,418526.0,1406.0,Normal Compressor,Built-in Stabilizer
+185,Whirlpool,215.0,Frost Free, Triple Door,,"24,490","30,150",18 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+186,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+187,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+188,Haier,602.0,Frost Free,,,"62,490","1,09,390",42 ,4.5,52069.0,211.0,Inverter Compressor,Built-in Stabilizer
+189,Haier,240.0,Frost Free, Double Door,3.0,"24,790","36,490",32 ,4.3,32885.0,271.0,Inverter Compressor,Built-in Stabilizer
+190,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"19,590","24,999",21 ,4.4,415359.0,1477.0,Digital Inverter Compressor,Built-in Stabilizer
+191,G,343.0,Frost Free, Double Door,3.0,"41,990","62,999",33 ,4.4,4929.0,94.0,Smart Inverter Compressor,Built-in Stabilizer
+192,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+193,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+194,Voltas,228.0,Frost Free, Double Door,3.0,"23,690","40,490",41 ,4.1,11954.0,172.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+195,realme,205.0,Direct Cool, Single Door,2.0,"13,690","24,990",45 ,4.1,12631.0,330.0,Inverter Compressor,Built-in Stabilizer
+196,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+197,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+198,realme,584.0,Frost Free,,,"46,990","89,990",47 ,4.4,4685.0,91.0,Advanced Inverter Compressor,Built-in Stabilizer
+199,Whirlpool,500.0,Frost Free, Double Door,3.0,"61,190","88,600",30 ,4.1,1126.0,19.0,Inverter Compressor,Built-in Stabilizer
+200,Godrej,183.0,Direct Cool, Single Door,2.0,"13,190","16,990",22 ,4.3,39112.0,526.0,Fixed Speed Compressor,Built-in Stabilizer
+201,Haier,190.0,Direct Cool, Single Door,5.0,"17,990","25,990",30 ,4.2,2797.0,56.0,Normal,Built-in Stabilizer
+202,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+203,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+204,MOTOROA,183.0,Direct Cool, Single Door,4.0,"13,690","24,990",45 ,4.1,194.0,9.0,Inverter Compressor,Built-in Stabilizer
+205,Whirlpool,184.0,Direct Cool, Single Door,4.0,"16,390","20,700",20 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+206,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+207,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+208,SAMSUNG,396.0,Frost Free, Double Door,2.0,"45,990","64,990",29 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+209,iebherr,205.0,Direct Cool, Single Door,4.0,"15,590","25,660",39 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+210,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+211,IFB,187.0,Direct Cool, Single Door,2.0,"13,490","16,750",19 ,4.3,3434.0,36.0,Reciprocating Compressor,Built-in Stabilizer
+212,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+213,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+214,Voltas,248.0,Frost Free, Double Door,3.0,"24,990","43,990",43 ,4.3,3185.0,18.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+215,MarQ,183.0,Direct Cool, Single Door,2.0,"11,690","19,990",41 ,4.1,16500.0,680.0,Reciprocating Compressor,Built-in Stabilizer
+216,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+217,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+218,Voltas,640.0,Frost Free,,,"61,990","1,00,990",38 ,4.3,32071.0,170.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+219,BOSCH,207.0,Direct Cool, Single Door,3.0,"17,990","28,490",36 ,4.5,5203.0,25.0,Reciprocating Compressor,Built-in Stabilizer
+220,Whirlpool,207.0,Direct Cool, Single Door,3.0,"15,590","21,700",28 ,4.3,38316.0,840.0,Roy,Built-in Stabilizer
+221,CANDY,190.0,Direct Cool, Single Door,5.0,"14,690","19,490",24 ,4.3,31888.0,225.0,Inverter Compressor,Built-in Stabilizer
+222,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+223,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+224,Whirlpool,235.0,Frost Free, Double Door,2.0,"23,709","29,175",18 ,4.3,32219.0,233.0,Inverter Compressor,Built-in Stabilizer
+225,BOSCH,207.0,Direct Cool, Single Door,5.0,"20,490","29,490",30 ,4.5,5203.0,25.0,Reciprocating Compressor,Built-in Stabilizer
+226,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+227,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+228,G,246.0,Frost Free, Double Door,3.0,"28,990","39,299",26 ,4.3,3470.0,35.0,Smart Inverter Compressor,Built-in Stabilizer
+229,iebherr,265.0,Frost Free, Double Door,3.0,"25,790","37,490",31 ,4.5,540.0,8.0,Nextgen 8 Step Inverter Compressor,Built-in Stabilizer
+230,CANDY,190.0,Direct Cool, Single Door,4.0,"13,690","17,990",23 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+231,Kenstar,208.0,Direct Cool, Single Door,3.0,"13,990","27,990",50 ,4.1,1105.0,11.0,Inverter Compressor,Built-in Stabilizer
+232,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+233,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+234,Whirlpool,207.0,Direct Cool, Single Door,3.0,"16,990","21,800",22 ,4.4,4135.0,7.0,Inverter Compressor,Built-in Stabilizer
+235,Whirlpool,325.0,Frost Free, Double Door,3.0,"33,990","49,950",31 ,4.0,41109.0,74.0,Reciprocating Compressor,Built-in Stabilizer
+236,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+237,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+238,SAMSUNG,184.0,Direct Cool, Single Door,2.0,"16,490","18,999",13 ,4.4,458.0,4.0,Digital Inverter Compressor,Built-in Stabilizer
+239,loyd,188.0,Direct Cool, Single Door,3.0,"15,267","20,090",24 ,4.3,35341.0,500.0,Fixed speed,Built-in Stabilizer
+240,Haier,358.0,Frost Free, Double Door,3.0,"37,490","54,990",31 ,4.3,31738.0,172.0,Inverter Compressor,Built-in Stabilizer
+241,Panasonic,308.0,Frost Free, Double Door,3.0,"27,999","45,500",38 ,4.3,3476.0,66.0,Inverter Compressor,Built-in Stabilizer
+242,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+243,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+244,Whirlpool,207.0,Direct Cool, Single Door,5.0,"19,340","25,050",22 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+245,Whirlpool,192.0,Direct Cool, Single Door,4.0,"18,190","22,250",18 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+246,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+247,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+248,iebherr,205.0,Direct Cool, Single Door,4.0,"15,690","27,010",41 ,3.9,917.0,2.0,Reciprocating,Built-in Stabilizer
+249,G,43.0,Direct Cool, Single Door,1.0,"9,990","11,099",9 ,4.1,1132.0,15.0,Reciprocating Compressor,Built-in Stabilizer
+250,Whirlpool,200.0,Direct Cool, Single Door,5.0,"17,990","20,250",11 ,4.4,41962.0,217.0,DC Inverter Compressor,Built-in Stabilizer
+251,SAMSUNG,256.0,Frost Free, Double Door,3.0,"28,590","42,990",33 ,4.3,34828.0,303.0,Digital Inverter Compressor,Built-in Stabilizer
+252,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+253,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+254,Godrej,330.0,Frost Free, Double Door,2.0,"29,990","32,990",9 ,4.2,2344.0,28.0,Inverter compressor,Built-in Stabilizer
+255,Whirlpool,259.0,Frost Free, Double Door,2.0,"27,400","42,650",35 ,4.3,321.0,4.0,Inverter Compressor,Built-in Stabilizer
+256,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+257,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+258,G,655.0,Frost Free,,,"72,990","1,10,399",33 ,4.4,4581.0,42.0,Smart Inverter Compressor,
+259,Whirlpool,431.0,Frost Free, Double Door,2.0,,,,4.1,11368.0,108.0,Inverter Compressor,Built-in Stabilizer
+260,Midea,187.0,Direct Cool, Single Door,2.0,"11,490","18,990",39 ,,,,Reciprocating Compressor,Built-in Stabilizer
+261,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,990","20,750",13 ,4.2,23790.0,232.0,Reciprocating Compressor,Built-in Stabilizer
+262,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+263,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+264,Blue,45.0,Direct Cool, Single Door,2.0,"8,700","11,993",27 ,4.0,4256.0,22.0,Reciprocating Compressor,
+265,G,547.0,Frost Free, Double Door,2.0,"65,990","73,090",9 ,4.4,49.0,1.0,Inverter inear Compressor,Built-in Stabilizer
+266,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+267,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+268,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"18,190","23,999",24 ,4.4,44010.0,303.0,Digital Inverter Compressor,Built-in Stabilizer
+269,G,650.0,Frost Free,,,"71,299","1,22,999",42 ,4.4,4581.0,42.0,Smart Inverter Compressor,
+270,G,288.0,Frost Free, Double Door,2.0,"30,990","33,990",8 ,4.4,41229.0,107.0,Smart Inverter Compressor,Built-in Stabilizer
+271,Whirlpool,215.0,Frost Free, Triple Door,,"23,990","32,150",25 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+272,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+273,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+274,Haier,300.0,Frost Free, Double Door,2.0,"30,790","47,990",35 ,,,,Inverter,Built-in Stabilizer
+275,Whirlpool,235.0,Frost Free, Double Door,2.0,"23,990","30,400",21 ,4.3,31872.0,162.0,Reciprocating Compressor,Built-in Stabilizer
+276,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+277,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+278,Whirlpool,259.0,Frost Free, Double Door,2.0,"27,400","42,650",35 ,4.3,321.0,4.0,Inverter Compressor,Built-in Stabilizer
+279,Whirlpool,192.0,Direct Cool, Single Door,3.0,"15,549","20,800",25 ,4.3,314.0,2.0,Non Inverter Compressor,Built-in Stabilizer
+280,SAMSUNG,330.0,Frost Free, Double Door,2.0,"36,990","54,990",32 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+281,loyd,340.0,Frost Free, Double Door,3.0,"30,190","44,990",32 ,4.3,312.0,2.0,Inverter Compressor,Built-in Stabilizer
+282,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+283,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+284,Whirlpool,200.0,Direct Cool, Single Door,5.0,"17,990","20,250",11 ,4.4,41962.0,217.0,DC Inverter Compressor,Built-in Stabilizer
+285,Whirlpool,411.0,Frost Free, Double Door,2.0,"46,990","61,800",23 ,4.1,11368.0,108.0,Inverter Compressor,Built-in Stabilizer
+286,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+287,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+288,loyd,178.0,Direct Cool, Single Door,2.0,"13,290","17,990",26 ,4.3,391.0,4.0,Fixed Speed,Built-in Stabilizer
+289,iebherr,310.0,Frost Free, Double Door,2.0,"36,390","58,890",38 ,3.5,54.0,0.0,NextGen 8 Step Inverter Compressor,Built-in Stabilizer
+290,G,655.0,Frost Free,,,"72,990","1,10,399",33 ,4.4,4581.0,42.0,Smart Inverter Compressor,
+291,SAMSUNG,236.0,Frost Free, Double Door,2.0,"23,490","33,990",30 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+292,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+293,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+294,Whirlpool,259.0,Frost Free, Double Door,2.0,"29,990","32,650",8 ,4.3,3677.0,63.0,Inverter Compressor,Built-in Stabilizer
+295,G,201.0,Direct Cool, Single Door,5.0,"19,490","25,999",25 ,4.5,518694.0,1174.0,Smart Inverter Compressor,Built-in Stabilizer
+296,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+297,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+298,IFB,206.0,Direct Cool, Single Door,4.0,"19,990","28,250",29 ,4.5,561.0,6.0,Reciprocating Compressor,Built-in Stabilizer
+299,Haier,598.0,Frost Free,,,"80,490","1,30,990",38 ,4.4,48.0,0.0,Inverter,Built-in Stabilizer
+300,G,185.0,Direct Cool, Single Door,4.0,"16,490","21,999",25 ,4.5,51634.0,127.0,Smart Inverter Compressor,Built-in Stabilizer
+301,loyd,310.0,Frost Free, Double Door,3.0,"31,990","40,990",21 ,3.9,953.0,11.0,Fixed speed,Built-in Stabilizer
+302,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+303,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+304,Panasonic,279.0,Frost Free, Double Door,3.0,"27,590","42,800",35 ,4.3,3476.0,66.0,Inverter Compressor,Built-in Stabilizer
+305,SAMSUNG,183.0,Direct Cool, Single Door,1.0,"14,975","15,999",6 ,4.2,234.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+306,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+307,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+308,IFB,265.0,Frost Free, Double Door,2.0,"24,199","37,600",35 ,3.9,983.0,11.0,Inverter Compressor,Built-in Stabilizer
+309,Whirlpool,184.0,Direct Cool, Single Door,3.0,"14,990","18,150",17 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+310,Whirlpool,184.0,Direct Cool, Single Door,2.0,"15,990","17,900",10 ,4.3,3543.0,42.0,Non Inverter Compressor,Built-in Stabilizer
+311,Whirlpool,235.0,Frost Free, Triple Door,,"27,990","35,800",21 ,4.3,315495.0,1802.0,Reciprocating Compressor,Built-in Stabilizer
+312,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+313,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+314,SAMSUNG,322.0,Frost Free, Double Door,3.0,"37,490","56,990",34 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+315,Godrej,268.0,Direct Cool, Single Door,3.0,"23,490","30,490",22 ,4.3,34924.0,412.0,Inverter Compressor,Built-in Stabilizer
+316,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+317,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+318,SAMSUNG,523.0,Frost Free, Double Door,2.0,"64,490","80,990",20 ,4.5,5221.0,23.0,Digital Inverter Compressor,Built-in Stabilizer
+319,IFB,187.0,Direct Cool, Single Door,3.0,"15,990","19,650",18 ,4.3,3215.0,11.0,Reciprocating Compressor,Built-in Stabilizer
+320,SAMSUNG,256.0,Frost Free, Double Door,2.0,"32,990","41,990",21 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+321,Whirlpool,192.0,Direct Cool, Single Door,5.0,"18,390","23,400",21 ,4.3,31286.0,94.0,Inverter,Built-in Stabilizer
+322,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+323,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+324,Godrej,600.0,Frost Free, Glass Door,3.0,"69,990","1,15,990",39 ,3.8,84.0,0.0,Inverter Compressor,Built-in Stabilizer
+325,Whirlpool,184.0,Direct Cool, Single Door,4.0,"15,890","20,350",21 ,4.5,5123.0,11.0,DC Inverter Compressor,Built-in Stabilizer
+326,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+327,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+328,G,398.0,Frost Free, Double Door,2.0,"45,490","48,190",5 ,4.3,394.0,10.0,Smart Inverter Compressor,Built-in Stabilizer
+329,Whirlpool,258.0,Frost Free, Double Door,2.0,,,,4.0,441.0,1.0,inear Compressor,Built-in Stabilizer
+330,SAMSUNG,350.0,Frost Free, Double Door,2.0,"38,990","57,990",32 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+331,BOSCH,303.0,Frost Free, Triple Door,3.0,"37,990","58,290",34 ,4.3,3119.0,8.0,Vario Inverter Compressor,
+332,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+333,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+334,loyd,188.0,Direct Cool, Single Door,5.0,"16,980","24,890",31 ,4.4,4750.0,52.0,Inverter Compressor,Built-in Stabilizer
+335,loyd,188.0,Direct Cool, Single Door,5.0,"16,980","16,990",,4.4,4750.0,52.0,Inverter Compressor,Built-in Stabilizer
+336,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+337,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+338,G,340.0,Frost Free, Double Door,3.0,"45,990","56,610",18 ,4.1,119.0,2.0,Smart Inverter Compressor,Built-in Stabilizer
+339,Whirlpool,184.0,Direct Cool, Single Door,4.0,"15,220","21,700",29 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+340,Godrej,234.0,Frost Free, Double Door,2.0,"22,990","30,990",25 ,4.3,39008.0,880.0,Inverter Compressor,Built-in Stabilizer
+341,loyd,240.0,Frost Free, Double Door,2.0,"23,889","37,890",36 ,,,,Inverter Compressor,Built-in Stabilizer
+342,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+343,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+344,SAMSUNG,236.0,Frost Free, Double Door,2.0,"27,000","35,990",24 ,4.4,459.0,6.0,Digital Inverter Compressor,Built-in Stabilizer
+345,Whirlpool,215.0,Direct Cool, Single Door,5.0,"18,590","25,800",27 ,4.3,31215.0,116.0,IntelliSense Inverter Compressor,Built-in Stabilizer
+346,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+347,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+348,Godrej,330.0,Frost Free, Double Door,2.0,"29,990","32,990",9 ,4.2,2344.0,28.0,Inverter compressor,Built-in Stabilizer
+349,SAMSUNG,198.0,Direct Cool, Single Door,5.0,"17,990","21,990",18 ,4.5,52292.0,259.0,Digital Inverter Compressor,Built-in Stabilizer
+350,Haier,445.0,Frost Free, Double Door,2.0,"54,490","78,490",30 ,4.0,44.0,1.0,Inverter,Built-in Stabilizer
+351,SAMSUNG,215.0,Direct Cool, Single Door,5.0,"24,499","26,999",9 ,4.4,4132.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+352,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+353,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+354,loyd,200.0,Direct Cool, Single Door,2.0,"15,531","19,740",21 ,,,,Reciprocating Compressor,Built-in Stabilizer
+355,Whirlpool,228.0,Frost Free, Triple Door,,"26,290","35,800",26 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+356,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+357,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+358,G,630.0,Frost Free, Double Door,3.0,"74,990","87,990",14 ,4.4,446.0,4.0,Inverter inear Compressor,Built-in Stabilizer
+359,SAMSUNG,256.0,Frost Free, Double Door,2.0,"29,490","41,990",29 ,4.0,45.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+360,BOSCH,187.0,Direct Cool, Single Door,4.0,"18,990","25,490",25 ,4.5,5203.0,25.0,Reciprocating Compressor,Built-in Stabilizer
+361,Haier,325.0,Frost Free, Double Door,3.0,"49,990","62,990",20 ,4.5,58.0,3.0,Inverter,Built-in Stabilizer
+362,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+363,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+364,SAMSUNG,215.0,Direct Cool, Single Door,4.0,"22,199","27,999",20 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+365,Panasonic,336.0,Frost Free, Double Door,3.0,"37,490","43,000",12 ,4.2,219.0,0.0,Inverter Compressor,Built-in Stabilizer
+366,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+367,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+368,iebherr,310.0,Frost Free, Double Door,2.0,"34,490","58,890",41 ,3.5,54.0,0.0,NextGen 8 Step Inverter Compressor,Built-in Stabilizer
+369,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,500","19,950",12 ,4.7,73.0,1.0,Non Inverter,
+370,BP,45.0,Direct Cool, Single Door,2.0,"9,290","12,490",25 ,3.9,98.0,1.0,Reciprocating Compressor,Built-in Stabilizer
+371,Whirlpool,325.0,Frost Free, Double Door,3.0,"38,290","44,950",14 ,4.2,237.0,5.0,Intellisense Inverter Compressor,Built-in Stabilizer
+372,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+373,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+374,Haier,190.0,Direct Cool, Single Door,4.0,"19,990","27,490",27 ,4.2,277.0,8.0,reciprocatory compressor,Built-in Stabilizer
+375,Whirlpool,185.0,Direct Cool, Single Door,1.0,"13,250","15,950",16 ,4.0,413.0,2.0,Normal Compressor,Built-in Stabilizer
+376,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+377,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+378,Haier,325.0,Frost Free, Double Door,3.0,"34,990","50,990",31 ,4.3,31738.0,172.0,Inverter Compressor,Built-in Stabilizer
+379,Whirlpool,215.0,Frost Free, Triple Door,,"26,000","30,800",15 ,4.3,3859.0,88.0,Normal Compressor,Built-in Stabilizer
+380,G,650.0,Direct Cool,,5.0,"1,09,990","1,52,999",28 ,,,,inverter compressor,Built-in Stabilizer
+381,SAMSUNG,183.0,Direct Cool, Single Door,4.0,"18,500","21,999",15 ,4.0,425.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+382,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+383,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+384,SAMSUNG,236.0,Frost Free, Double Door,2.0,"24,460","32,990",25 ,5.0,53.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+385,Whirlpool,192.0,Direct Cool, Single Door,4.0,"17,790","22,500",20 ,3.9,926.0,2.0,Inverter Compressor,Built-in Stabilizer
+386,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+387,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+388,SAMSUNG,523.0,Frost Free, Double Door,2.0,"61,990","80,990",23 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+389,SAMSUNG,653.0,Frost Free,,5.0,"99,990","1,50,000",33 ,4.3,32437.0,162.0,Digital Inverter Compressor,Built-in Stabilizer
+390,Whirlpool,185.0,Direct Cool, Single Door,1.0,"12,490","17,350",28 ,4.1,116.0,1.0,Normal Compressor,Built-in Stabilizer
+391,loyd,310.0,Frost Free, Double Door,3.0,"31,990","40,990",21 ,3.9,953.0,11.0,Fixed speed,Built-in Stabilizer
+392,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+393,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+394,Godrej,253.0,Frost Free, Double Door,2.0,"24,200","32,000",24 ,5.0,54.0,1.0,Inverter,
+395,Whirlpool,185.0,Direct Cool, Single Door,1.0,"13,250","15,950",16 ,4.0,413.0,2.0,Normal Compressor,Built-in Stabilizer
+396,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+397,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+398,Godrej,564.0,Frost Free,,,"50,999","90,000",43 ,4.4,4891.0,73.0,Fixed Speed,
+399,Whirlpool,215.0,Direct Cool, Single Door,5.0,"18,590","25,800",27 ,4.3,31215.0,116.0,IntelliSense Inverter Compressor,Built-in Stabilizer
+400,BP,45.0,Direct Cool, Single Door,2.0,"9,290","12,490",25 ,3.9,98.0,1.0,Reciprocating Compressor,Built-in Stabilizer
+401,Whirlpool,184.0,Direct Cool, Single Door,3.0,"14,850","19,700",24 ,4.5,510.0,0.0,Normal Compressor,Built-in Stabilizer
+402,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+403,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+404,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"16,600","19,999",16 ,4.7,73.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+405,Whirlpool,325.0,Frost Free, Double Door,2.0,"38,290","47,250",18 ,4.3,332.0,3.0,Inverter Compressor,Built-in Stabilizer
+406,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+407,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+408,SAMSUNG,350.0,Frost Free, Double Door,2.0,"38,990","57,990",32 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+409,SAMSUNG,301.0,Frost Free, Double Door,2.0,"35,990","49,990",28 ,4.2,211.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+410,Godrej,210.0,Direct Cool, Single Door,5.0,"16,990","25,090",32 ,4.3,3401.0,36.0,Inverter Compressor,Built-in Stabilizer
+411,Whirlpool,312.0,Frost Free, Double Door,3.0,"40,590","55,150",26 ,4.4,431.0,3.0,Inverter Compressor,Built-in Stabilizer
+412,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+413,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+414,Godrej,268.0,Direct Cool, Single Door,3.0,"23,490","29,990",21 ,4.3,34924.0,412.0,Inverter Compressor,Built-in Stabilizer
+415,SAMSUNG,183.0,Direct Cool, Single Door,5.0,"17,990","20,999",14 ,4.4,4948.0,56.0,Digital Inverter Compressor,Built-in Stabilizer
+416,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+417,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+418,SAMSUNG,192.0,Direct Cool, Single Door,2.0,"18,990",,,4.5,536.0,2.0,inear Compressor,Built-in Stabilizer
+419,Whirlpool,235.0,Frost Free, Double Door,2.0,"22,729","31,000",26 ,3.9,934.0,4.0,Inverter Compressor,Built-in Stabilizer
+420,SAMSUNG,183.0,Direct Cool, Single Door,2.0,"19,999",,,4.8,84.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+421,Haier,237.0,Frost Free, Double Door,2.0,"23,490","33,490",29 ,4.4,45877.0,532.0,Normal Compressor,Built-in Stabilizer
+422,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+423,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+424,Haier,215.0,Direct Cool, Single Door,3.0,"21,599","27,990",22 ,4.5,532.0,3.0,Digital Inverter,Built-in Stabilizer
+425,MarQ,183.0,Direct Cool, Single Door,3.0,"12,990","21,990",40 ,4.1,16500.0,680.0,Reciprocating Compressor,Built-in Stabilizer
+426,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+427,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+428,Whirlpool,235.0,Frost Free, Double Door,2.0,"22,590","25,800",12 ,4.1,1249.0,13.0,Rotary Compressor,Built-in Stabilizer
+429,SAMSUNG,183.0,Direct Cool, Single Door,1.0,"16,200","17,999",9 ,4.3,311.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+430,G,412.0,Frost Free, Double Door,1.0,"45,490","58,699",22 ,4.4,471.0,5.0,Smart Inverter Compressor,Built-in Stabilizer
+431,loyd,587.0,Frost Free,,,"68,090","89,990",24 ,4.3,3174.0,36.0,Fixed Speed,Built-in Stabilizer
+432,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+433,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+434,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"15,990","21,999",27 ,4.2,222.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+435,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"15,190","19,999",24 ,4.5,521.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+436,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+437,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+438,iebherr,240.0,Frost Free, Double Door,2.0,"22,090","39,720",44 ,3.7,710.0,1.0,NextGen 8 Step Inverter Compressor,Built-in Stabilizer
+439,Haier,253.0,Direct Cool, Single Door,3.0,"20,990","30,990",32 ,3.7,711.0,3.0,Inverter Compressor,Built-in Stabilizer
+440,SAMSUNG,256.0,Frost Free, Double Door,2.0,"31,500","42,990",26 ,,,,Digital Inverter,Built-in Stabilizer
+441,Rockwell,45.0,Direct Cool, Single Door,2.0,"8,500","18,515",54 ,4.0,44.0,0.0,inear Compressor,
+442,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+443,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+444,loyd,260.0,Frost Free, Double Door,2.0,"28,989","43,990",34 ,,,,Inverter Compressor,Built-in Stabilizer
+445,SAMSUNG,355.0,Frost Free, Double Door,2.0,"37,599","63,990",41 ,4.3,3652.0,52.0,Digital Inverter Compressor,Built-in Stabilizer
+446,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+447,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+448,G,412.0,Frost Free, Double Door,1.0,"45,490","58,699",22 ,4.4,471.0,5.0,Smart Inverter Compressor,Built-in Stabilizer
+449,SAMSUNG,189.0,Frost Free, Single Door,4.0,"17,100","21,999",22 ,4.3,338.0,3.0,Digital Inverter Compressor,Built-in Stabilizer
+450,SAMSUNG,256.0,Frost Free, Double Door,2.0,"24,999","38,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+451,Godrej,272.0,Frost Free, Double Door,2.0,"26,790","39,990",33 ,4.1,1710.0,57.0,Inverter Compressor,Built-in Stabilizer
+452,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+453,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+454,Whirlpool,192.0,Direct Cool, Single Door,3.0,"16,750","18,775",10 ,4.2,2919.0,142.0,Reciprocatory Compressor,Built-in Stabilizer
+455,Panasonic,237.0,Frost Free, Double Door,3.0,"22,990","34,100",32 ,4.4,439.0,2.0,Inverter Compressor,Built-in Stabilizer
+456,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+457,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+458,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,950","20,200",11 ,4.3,38316.0,840.0,Roy,Built-in Stabilizer
+459,SAMSUNG,355.0,Frost Free, Double Door,2.0,"37,599","63,990",41 ,4.3,3652.0,52.0,Digital Inverter Compressor,Built-in Stabilizer
+460,Godrej,472.0,Frost Free, Double Door,2.0,"50,465","64,990",22 ,,,,Inverter Compressor,Built-in Stabilizer
+461,G,322.0,Frost Free, Double Door,2.0,"35,990","46,199",22 ,4.5,53416.0,389.0,Smart Inverter Compressor,Built-in Stabilizer
+462,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+463,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+464,Voltas,248.0,Frost Free, Double Door,2.0,"23,490","39,990",41 ,4.3,3185.0,18.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+465,SAMSUNG,256.0,Frost Free, Double Door,2.0,"24,999","38,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+466,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+467,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+468,iebherr,310.0,Frost Free, Double Door,2.0,"42,390","64,990",34 ,4.8,84.0,1.0,NextGen 8 Step Inverter Compressor,Built-in Stabilizer
+469,Haier,598.0,Frost Free,,,"93,990","1,47,290",36 ,4.5,52069.0,211.0,Inverter Compressor,Built-in Stabilizer
+470,SAMSUNG,189.0,Direct Cool, Single Door,5.0,"17,990","24,999",28 ,4.5,534143.0,2891.0,Digital Inverter Compressor,Built-in Stabilizer
+471,SAMSUNG,275.0,Frost Free, Double Door,3.0,"28,990","36,990",21 ,4.4,47106.0,720.0,Digital Inverter Compressor,Built-in Stabilizer
+472,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+473,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+474,Whirlpool,236.0,Direct Cool, Single Door,3.0,"19,190","26,990",28 ,3.5,58.0,0.0,Normal Compressor,Built-in Stabilizer
+475,Whirlpool,192.0,Direct Cool, Single Door,3.0,"15,920","18,600",14 ,4.3,38316.0,840.0,Roy,Built-in Stabilizer
+476,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+477,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+478,Whirlpool,235.0,Frost Free, Double Door,2.0,"23,990","30,200",20 ,4.3,31872.0,162.0,Reciprocating Compressor,Built-in Stabilizer
+479,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"17,994","22,056",18 ,4.2,229.0,3.0,Digital Inverter Compressor,Built-in Stabilizer
+480,SAMSUNG,550.0,Frost Free, French Door,,"69,990","87,990",20 ,4.4,4591.0,71.0,Digital Inverter Compressor,Built-in Stabilizer
+481,Whirlpool,235.0,Frost Free, Double Door,2.0,"23,490","30,750",23 ,4.3,344.0,2.0,Intellisense Inverter,Built-in Stabilizer
+482,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+483,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+484,Haier,237.0,Frost Free, Double Door,2.0,"30,990","40,990",24 ,4.5,56.0,1.0,Inverter,Built-in Stabilizer
+485,G,679.0,Frost Free,,,"74,990","98,990",24 ,4.5,5288.0,35.0,Inverter inear Compressor,Built-in Stabilizer
+486,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+487,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+488,Whirlpool,235.0,Frost Free, Double Door,3.0,"26,240","34,800",24 ,3.9,9198.0,13.0,Inverter Compressor,Built-in Stabilizer
+489,IFB,265.0,Frost Free, Double Door,2.0,"27,990","40,750",31 ,,,,Inverter Compressor,Built-in Stabilizer
+490,Whirlpool,235.0,Frost Free, Double Door,2.0,"24,490","29,500",16 ,3.9,919.0,1.0,Digital Inverter,Built-in Stabilizer
+491,SAMSUNG,376.0,Frost Free, Double Door,2.0,"49,500","67,990",27 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+492,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+493,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+494,Voltas,183.0,Direct Cool, Single Door,4.0,"15,490","25,890",40 ,4.4,46442.0,526.0,Reciprocating Compressor,Built-in Stabilizer
+495,Voltas,268.0,Frost Free, Double Door,3.0,"31,690","39,990",20 ,4.3,3185.0,18.0,Pro Smart Inverter Compressor,Built-in Stabilizer
+496,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+497,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+498,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"15,700","19,999",21 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+499,iebherr,205.0,Direct Cool, Single Door,3.0,"15,190","26,010",41 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+500,SAMSUNG,183.0,Direct Cool, Single Door,4.0,"17,990","22,000",18 ,4.6,617.0,4.0,Digital Inverter Compressor,Built-in Stabilizer
+501,iebherr,205.0,Direct Cool, Single Door,4.0,"17,099","27,010",36 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+502,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+503,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+504,BOSCH,187.0,Direct Cool, Single Door,4.0,"17,290","24,490",29 ,4.5,5203.0,25.0,Reciprocating Compressor,Built-in Stabilizer
+505,Haier,265.0,Frost Free, Double Door,2.0,"26,990","40,490",33 ,4.7,73.0,0.0,Normal,Built-in Stabilizer
+506,Acer,215.0,Direct Cool, Single Door,3.0,"15,490","23,999",35 ,,,,Fixed Compressor,Built-in Stabilizer
+507,BOSCH,335.0,Frost Free, Triple Door,3.0,"34,299","68,790",50 ,4.3,3119.0,8.0,Vario Inverter Compressor,
+508,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+509,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+510,Godrej,237.0,Direct Cool, Double Door,3.0,"20,390","22,990",11 ,4.3,34924.0,412.0,Inverter Compressor,Built-in Stabilizer
+511,Voltas,183.0,Direct Cool, Single Door,4.0,"14,690","27,890",47 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+512,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+513,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+514,G,380.0,Frost Free, Double Door,2.0,"41,900","55,890",25 ,,,,Smart Inverter Compressor,Built-in Stabilizer
+515,Haier,190.0,Direct Cool, Single Door,4.0,"20,490","25,790",20 ,4.4,419363.0,1450.0,Normal Compressor,Built-in Stabilizer
+516,BOSCH,269.0,Frost Free, Double Door,3.0,"35,190","46,990",25 ,,,,VarioInverter Compressor,Built-in Stabilizer
+517,Haier,190.0,Direct Cool, Single Door,3.0,"16,990","23,990",29 ,4.3,33.0,0.0,Normal,Built-in Stabilizer
+518,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+519,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+520,Whirlpool,192.0,Direct Cool, Single Door,5.0,"18,972","22,750",16 ,,,,Reciprocatory Compressor,Built-in Stabilizer
+521,loyd,190.0,Direct Cool, Single Door,4.0,"16,190","24,390",33 ,4.3,35341.0,500.0,Fixed speed,Built-in Stabilizer
+522,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+523,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+524,Whirlpool,192.0,Direct Cool, Single Door,3.0,"16,449","22,256",26 ,4.3,3265.0,31.0,Inverter Compressor,Built-in Stabilizer
+525,SAMSUNG,385.0,Frost Free, Double Door,3.0,"55,699","71,990",22 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+526,Haier,190.0,Direct Cool, Single Door,3.0,"18,900","27,490",31 ,4.2,233.0,1.0,Inverter,Built-in Stabilizer
+527,Haier,215.0,Direct Cool, Single Door,3.0,"18,990","28,000",32 ,,,,Normal Compressor,Built-in Stabilizer
+528,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+529,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+530,loyd,178.0,Direct Cool, Single Door,3.0,"15,343","20,553",25 ,4.3,35341.0,500.0,Fixed speed,Built-in Stabilizer
+531,BP,85.0,Direct Cool, Single Door,2.0,"11,290","15,000",24 ,4.5,54.0,0.0,Reciprocating Compressor,Built-in Stabilizer
+532,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+533,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+534,Whirlpool,190.0,Direct Cool, Single Door,3.0,,,,3.9,939.0,2.0,Non Inverter,
+535,Whirlpool,192.0,Direct Cool, Single Door,3.0,"18,990","22,500",15 ,4.3,385.0,6.0,Inverter Compressor,Built-in Stabilizer
+536,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,250","20,750",16 ,4.2,2403.0,42.0,IntelliSense Inverter Compressor,Built-in Stabilizer
+537,Whirlpool,235.0,Frost Free, Double Door,2.0,"24,990","31,500",20 ,4.3,31872.0,162.0,Reciprocating Compressor,Built-in Stabilizer
+538,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+539,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+540,Haier,328.0,Frost Free, Double Door,3.0,"40,199","62,990",36 ,,,,Inverter,Built-in Stabilizer
+541,Haier,355.0,Frost Free, Double Door,3.0,"39,490","65,390",39 ,4.4,4517.0,49.0,Normal Compressor,Built-in Stabilizer
+542,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+543,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+544,Whirlpool,327.0,Frost Free, Double Door,2.0,,,,4.2,2173.0,20.0,Inverter Compressor,Built-in Stabilizer
+545,iebherr,420.0,Frost Free, Double Door,2.0,"47,890","71,590",33 ,4.7,73.0,0.0,NextGen 8 Step Inverter Compressor,Built-in Stabilizer
+546,Panasonic,237.0,Frost Free, Double Door,3.0,"25,990","35,200",26 ,4.7,73.0,0.0,Inverter Compressor,Built-in Stabilizer
+547,SAMSUNG,291.0,Frost Free, Double Door,2.0,"42,247","51,990",18 ,3.0,34.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+548,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+549,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+550,loyd,310.0,Frost Free, Double Door,2.0,"29,490","39,990",26 ,3.9,953.0,11.0,Fixed speed,Built-in Stabilizer
+551,Haier,190.0,Direct Cool, Single Door,5.0,"18,699","26,999",30 ,4.2,25.0,1.0,Normal,Built-in Stabilizer
+552,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+553,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+554,SAMSUNG,363.0,Frost Free, Double Door,2.0,"44,990","61,990",27 ,4.4,48.0,3.0,Digital Inverter Compressor,Built-in Stabilizer
+555,SAMSUNG,215.0,Direct Cool, Single Door,4.0,"29,800","29,999",,4.4,416208.0,1313.0,Digital Inverter Compressor,Built-in Stabilizer
+556,iebherr,240.0,Frost Free, Double Door,2.0,"37,199","42,170",11 ,4.5,512.0,2.0,NextGen 8 Step Inverter Compressor,Built-in Stabilizer
+557,Whirlpool,231.0,Frost Free, Double Door,2.0,"26,090","34,700",24 ,3.7,73.0,0.0,Inverter Compressor,
+558,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+559,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+560,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,650","18,600",21 ,4.3,3307.0,21.0,Normal Compressor,Built-in Stabilizer
+561,Haier,445.0,Frost Free, Double Door,2.0,"53,990","81,390",33 ,3.8,88.0,0.0,Inverter Compressor,Built-in Stabilizer
+562,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+563,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+564,Godrej,180.0,Direct Cool, Single Door,5.0,"15,990","19,990",20 ,4.5,51421.0,98.0,Fixed Speed Compressor,Built-in Stabilizer
+565,BP,85.0,Direct Cool, Single Door,2.0,"9,999","15,000",33 ,3.7,714.0,2.0,Reciprocating Compressor,Built-in Stabilizer
+566,Haier,190.0,Direct Cool, Single Door,3.0,"16,879","22,990",26 ,4.3,312.0,2.0,Normal,Built-in Stabilizer
+567,Haier,602.0,Frost Free,,3.0,"72,990","1,22,490",40 ,4.1,116.0,3.0,Inverter Compressor,Built-in Stabilizer
+568,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+569,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+570,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"19,200","23,999",19 ,3.2,29.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+571,SAMSUNG,192.0,Direct Cool, Single Door,3.0,"15,090","17,990",16 ,4.4,413416.0,1112.0,Digital Inverter Compressor,Built-in Stabilizer
+572,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+573,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+574,BOSCH,508.0,Frost Free, Double Door,2.0,"89,999","1,05,990",15 ,,,,VarioInverter Compressor,Built-in Stabilizer
+575,Whirlpool,236.0,Direct Cool, Single Door,4.0,"20,990","27,800",24 ,4.4,418647.0,1296.0,Inverter Compressor,Built-in Stabilizer
+576,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"19,490","25,999",25 ,4.2,260.0,6.0,Digital Inverter Compressor,Built-in Stabilizer
+577,Godrej,600.0,Frost Free,,3.0,"74,990","1,24,990",40 ,3.8,84.0,0.0,Inverter Compressor,Built-in Stabilizer
+578,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+579,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+580,BOSCH,508.0,Frost Free, Double Door,2.0,"80,811","1,03,050",21 ,,,,Inverter Compressor,Built-in Stabilizer
+581,Godrej,268.0,Direct Cool, Single Door,3.0,"23,490","29,990",21 ,4.3,34924.0,412.0,Inverter Compressor,Built-in Stabilizer
+582,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+583,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+584,Whirlpool,327.0,Frost Free, Double Door,2.0,"36,240","55,450",34 ,4.2,21061.0,126.0,Inverter Compressor,Built-in Stabilizer
+585,Whirlpool,325.0,Frost Free, Double Door,3.0,"37,290","41,550",10 ,4.2,265.0,9.0,Intellisense Inverter Compressor,Built-in Stabilizer
+586,G,185.0,Direct Cool, Single Door,3.0,"20,490","22,299",8 ,4.4,43598.0,421.0,Smart Inverter Compressor,Built-in Stabilizer
+587,Whirlpool,259.0,Frost Free, Double Door,2.0,"30,740","41,000",25 ,4.1,11368.0,108.0,Inverter Compressor,Built-in Stabilizer
+588,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+589,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+590,Whirlpool,570.0,Frost Free,,,"71,990","1,17,750",38 ,4.3,31016.0,101.0,Intellisense Inverter,Built-in Stabilizer
+591,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"15,990","21,999",27 ,4.2,222.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+592,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+593,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+594,SAMSUNG,246.0,Direct Cool, Single Door,3.0,"27,499","30,999",11 ,4.2,265.0,7.0,Digital Inverter Compressor,Built-in Stabilizer
+595,SAMSUNG,633.0,Frost Free,,3.0,"99,990","1,52,000",34 ,4.3,32437.0,162.0,Digital Inverter Compressor,Built-in Stabilizer
+596,Haier,195.0,Direct Cool, Single Door,4.0,"16,990","18,400",7 ,4.4,420361.0,2204.0,Normal Compressor,Built-in Stabilizer
+597,BOSCH,243.0,Frost Free, Double Door,3.0,"29,426","39,490",25 ,,,,Inverter,Built-in Stabilizer
+598,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+599,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+600,SAMSUNG,236.0,Frost Free, Double Door,2.0,"26,990","32,990",18 ,,,,Inverter,Built-in Stabilizer
+601,SAMSUNG,236.0,Frost Free, Double Door,2.0,"27,700","37,990",27 ,3.9,918.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+602,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+603,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+604,Whirlpool,184.0,Direct Cool, Single Door,4.0,"16,400","20,700",20 ,4.4,413913.0,1410.0,Inverter Compressor,Built-in Stabilizer
+605,loyd,188.0,Direct Cool, Single Door,3.0,"13,490","21,990",38 ,4.2,223.0,2.0,Fixed Speed,Built-in Stabilizer
+606,Whirlpool,190.0,Direct Cool, Single Door,3.0,"15,990","18,000",11 ,4.4,4947.0,63.0,Non Inverter Compressor,Built-in Stabilizer
+607,Whirlpool,192.0,Direct Cool, Single Door,3.0,"16,550","23,800",30 ,3.9,911.0,1.0,Inverter,Built-in Stabilizer
+608,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+609,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+610,SAMSUNG,189.0,Direct Cool, Single Door,4.0,"20,106","23,999",16 ,4.4,42957.0,315.0,Digital Inverter Compressor,Built-in Stabilizer
+611,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,790","21,000",15 ,4.3,38316.0,840.0,Roy,Built-in Stabilizer
+612,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+613,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+614,SAMSUNG,183.0,Frost Free, Single Door,3.0,"20,490","21,999",6 ,4.2,25.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+615,Whirlpool,215.0,Frost Free, Triple Door,,"27,790","31,599",12 ,4.3,3859.0,88.0,Normal Compressor,Built-in Stabilizer
+616,Haier,205.0,Direct Cool, Single Door,3.0,"16,290","24,390",33 ,4.3,3559.0,29.0,Normal Compressor,Built-in Stabilizer
+617,iebherr,350.0,Frost Free, Double Door,2.0,"43,890","64,000",31 ,4.1,114.0,3.0,Nextgen 8 Step Inverter Compressor,Built-in Stabilizer
+618,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+619,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+620,Godrej,237.0,Direct Cool, Double Door,3.0,"20,390","22,990",11 ,4.3,34924.0,412.0,Inverter Compressor,Built-in Stabilizer
+621,SAMSUNG,314.0,Frost Free, Double Door,2.0,"35,999","41,990",14 ,4.3,3127.0,12.0,Digital Inverter Compressor,Built-in Stabilizer
+622,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+623,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+624,Haier,185.0,Direct Cool, Single Door,4.0,"19,999","27,490",27 ,4.1,113.0,1.0,Inverter,Built-in Stabilizer
+625,Whirlpool,215.0,Frost Free, Triple Door,,"28,990","38,650",24 ,4.2,2160.0,12.0,Inverter,Built-in Stabilizer
+626,Godrej,233.0,Frost Free, Double Door,2.0,"24,390","33,015",26 ,,,,Inverter Compressor,
+627,Acer,190.0,Direct Cool, Single Door,2.0,"13,489","20,999",35 ,4.6,654.0,5.0,Fixed Speed,Built-in Stabilizer
+628,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+629,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+630,Haier,598.0,Frost Free, Triple Door,,"99,990","1,49,290",33 ,5.0,53.0,0.0,Inverter,Built-in Stabilizer
+631,Whirlpool,192.0,Direct Cool, Single Door,3.0,"15,890","20,100",20 ,,,,Inverter,Built-in Stabilizer
+632,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+633,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+634,Panasonic,592.0,Frost Free,,,"78,990","95,000",16 ,4.5,5121.0,15.0,Inverter Compressor,Built-in Stabilizer
+635,Midea,215.0,Direct Cool, Single Door,2.0,"14,990","23,990",37 ,,,,Reciprocating Compressor,Built-in Stabilizer
+636,Haier,175.0,Direct Cool, Single Door,2.0,"13,900","18,000",22 ,4.3,310631.0,710.0,Normal Compressor,Built-in Stabilizer
+637,Whirlpool,192.0,Direct Cool, Single Door,3.0,"15,800","19,300",18 ,4.3,3121.0,9.0,Normal Compressor,Built-in Stabilizer
+638,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+639,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+640,loyd,178.0,Direct Cool, Single Door,2.0,"13,190","16,990",22 ,4.2,25.0,1.0,Reciprocating Compressor,Built-in Stabilizer
+641,Hitachi,403.0,Frost Free, Double Door,2.0,"43,990","66,000",33 ,3.2,25.0,1.0,Inverter,Built-in Stabilizer
+642,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+643,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+644,iebherr,205.0,Direct Cool, Single Door,3.0,"14,790","24,570",39 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+645,Whirlpool,440.0,Frost Free, Double Door,3.0,"53,290","70,750",24 ,4.3,312629.0,1391.0,Digital Inverter,Built-in Stabilizer
+646,SAMSUNG,322.0,Frost Free, Double Door,2.0,"43,990","57,990",24 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+647,Panasonic,268.0,Frost Free, Double Door,2.0,"22,990","30,500",24 ,4.4,41073.0,162.0,Inverter Compressor,Built-in Stabilizer
+648,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+649,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+650,iebherr,191.0,Direct Cool, Single Door,4.0,"18,490","23,390",20 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+651,Whirlpool,200.0,Direct Cool, Single Door,4.0,"17,550","22,600",22 ,4.3,3196.0,17.0,Normal Compressor,Built-in Stabilizer
+652,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+653,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+654,G,185.0,Direct Cool, Single Door,2.0,"16,899","17,699",4 ,4.4,49175.0,819.0,Reciprocating Compressor,Built-in Stabilizer
+655,loyd,283.0,Frost Free, Double Door,2.0,"25,990","35,990",27 ,3.2,25.0,2.0,Inverter,Built-in Stabilizer
+656,G,185.0,Direct Cool, Single Door,3.0,"20,699",,,4.6,633.0,3.0,Conventional Compressor,Built-in Stabilizer
+657,loyd,260.0,Frost Free, Double Door,2.0,"25,999","43,990",40 ,,,,Inverter Compressor,Built-in Stabilizer
+658,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+659,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+660,Whirlpool,207.0,Direct Cool, Single Door,3.0,"18,750","21,800",13 ,4.4,4135.0,7.0,Inverter Compressor,Built-in Stabilizer
+661,Haier,240.0,Frost Free, Double Door,2.0,"23,900","36,790",35 ,,,,Normal,Built-in Stabilizer
+662,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+663,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+664,Whirlpool,192.0,Direct Cool, Single Door,3.0,"16,858","20,050",15 ,4.2,252.0,1.0,Normal Compressor,Built-in Stabilizer
+665,G,260.0,Frost Free, Double Door,2.0,"33,819",,,4.4,422812.0,1815.0,Smart Inverter,Built-in Stabilizer
+666,Whirlpool,192.0,Direct Cool, Single Door,4.0,"16,350","21,999",25 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+667,Haier,190.0,Direct Cool, Single Door,2.0,"13,300","18,700",28 ,4.3,310631.0,710.0,Normal Compressor,Built-in Stabilizer
+668,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+669,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+670,IFB,241.0,Frost Free, Double Door,3.0,"25,990","39,990",35 ,,,,Reciprocating Compressor,Built-in Stabilizer
+671,MITASHI,510.0,Frost Free,,,"45,590","72,990",37 ,4.0,438.0,7.0,Reciprocatory Compressor,
+672,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+673,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+674,Haier,445.0,Frost Free, Double Door,2.0,"50,990","73,990",31 ,,,,Inverter,Built-in Stabilizer
+675,Electrolux,524.0,Frost Free,,,,,,3.3,33.0,1.0,Inverter,
+676,G,185.0,Direct Cool, Single Door,1.0,"15,890","17,990",11 ,4.3,361.0,4.0,RECIPROCATING COMPRESSOR,Built-in Stabilizer
+677,Acer,190.0,Direct Cool, Single Door,2.0,"17,049","19,999",14 ,4.6,654.0,5.0,Fixed Speed,Built-in Stabilizer
+678,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+679,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+680,Hitachi,375.0,Frost Free, Double Door,2.0,"40,790","61,800",33 ,3.4,45.0,2.0,Inverter,Built-in Stabilizer
+681,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,790","21,000",15 ,4.3,38316.0,840.0,Roy,Built-in Stabilizer
+682,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+683,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+684,Voltas,695.0,Frost Free, Double Door,2.0,"56,990","86,990",34 ,4.3,3182.0,22.0,Inverter Compressor,Built-in Stabilizer
+685,Voltas,185.0,Direct Cool, Single Door,5.0,"17,750","32,390",45 ,,,,Reciprocating Compressor,Built-in Stabilizer
+686,SAMSUNG,415.0,Frost Free, Double Door,1.0,"42,390","62,990",32 ,4.3,37.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+687,Electrolux,360.0,Frost Free, Double Door,1.0,"45,899","83,990",45 ,3.7,73.0,0.0,Inverter,
+688,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+689,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+690,Whirlpool,200.0,Direct Cool, Single Door,4.0,"17,550","22,600",22 ,4.3,3196.0,17.0,Normal Compressor,Built-in Stabilizer
+691,Godrej,180.0,Direct Cool, Single Door,4.0,"15,190","19,500",22 ,4.4,43103.0,225.0,Fixed speed compressor,Built-in Stabilizer
+692,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+693,Whirlpool,270.0,Frost Free, Triple Door,,"29,990","38,300",21 ,4.3,327720.0,2753.0,Inverter Compressor,Built-in Stabilizer
+694,Whirlpool,231.0,Frost Free, Double Door,2.0,"27,990","37,500",25 ,4.0,48.0,0.0,Digital Inverter,Built-in Stabilizer
+695,G,446.0,Frost Free, Double Door,1.0,"49,900","66,299",24 ,4.3,346.0,9.0,Smart Inverter Compressor,Built-in Stabilizer
+696,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,401","19,850",12 ,4.2,2125.0,8.0,Digital Compressor,Built-in Stabilizer
+697,Whirlpool,231.0,Frost Free, Double Door,2.0,"27,990","37,500",25 ,4.0,48.0,0.0,Digital Inverter,Built-in Stabilizer
+698,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+699,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+700,Whirlpool,184.0,Direct Cool, Single Door,4.0,"15,440","19,600",21 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+701,G,185.0,Direct Cool, Single Door,1.0,"15,875","16,990",6 ,4.5,535.0,1.0,RECIPROCATING COMPRESSOR,Built-in Stabilizer
+702,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+703,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+704,Godrej,180.0,Direct Cool, Single Door,4.0,"14,890","19,790",24 ,4.3,312383.0,1230.0,Fixed Speed Compressor,Built-in Stabilizer
+705,SAMSUNG,650.0,Frost Free,,,"1,74,870","2,26,000",22 ,,,,Reciprocating Compressor,Built-in Stabilizer
+706,Whirlpool,190.0,Direct Cool, Single Door,2.0,"15,990","18,700",14 ,4.4,41867.0,159.0,Normal Compressor,Built-in Stabilizer
+707,SAMSUNG,189.0,Direct Cool, Single Door,4.0,"20,459","24,999",18 ,4.4,42722.0,316.0,Digital Inverter Compressor,Built-in Stabilizer
+708,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+709,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+710,Whirlpool,235.0,Frost Free, Double Door,2.0,"28,490","37,650",24 ,,,,Inverter,Built-in Stabilizer
+711,Haier,328.0,Frost Free, Double Door,3.0,"32,399","62,990",48 ,,,,Inverter,Built-in Stabilizer
+712,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+713,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+714,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,400","19,850",12 ,4.5,56.0,1.0,Normal Compressor,Built-in Stabilizer
+715,G,412.0,Frost Free, Double Door,1.0,"52,990","69,299",23 ,4.4,434.0,3.0,Smart Inverter Compressor,Built-in Stabilizer
+716,Haier,205.0,Direct Cool, Single Door,3.0,"17,490","25,990",32 ,4.3,3559.0,29.0,Normal Compressor,Built-in Stabilizer
+717,Whirlpool,192.0,Direct Cool, Single Door,3.0,"17,990","25,490",29 ,,,,Non Inverter,
+718,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+719,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+720,SAMSUNG,551.0,Frost Free, Double Door,2.0,"71,990","82,990",13 ,4.6,674.0,4.0,Digital Inverter Compressor,Built-in Stabilizer
+721,loyd,260.0,Frost Free, Double Door,2.0,"25,999","43,990",40 ,,,,Inverter Compressor,Built-in Stabilizer
+722,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+723,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+724,Haier,205.0,Direct Cool, Single Door,3.0,"18,299","25,900",29 ,3.8,813.0,0.0,Inverter,Built-in Stabilizer
+725,Whirlpool,190.0,Direct Cool, Single Door,3.0,"13,150",,,4.2,2813.0,155.0,Reciprocatory Compressor,Built-in Stabilizer
+726,Whirlpool,192.0,Direct Cool, Single Door,3.0,"18,629","21,000",11 ,4.4,47.0,1.0,Reciprocatory,
+727,MarQ,560.0,Frost Free,,,"43,990","65,999",33 ,4.4,43290.0,477.0,Digital Inverter,Built-in Stabilizer
+728,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+729,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+730,Haier,185.0,Direct Cool, Single Door,4.0,"21,300","26,900",20 ,4.8,810.0,1.0,Inverter Compressor,Built-in Stabilizer
+731,Godrej,192.0,Direct Cool, Single Door,3.0,"18,490","23,490",21 ,3.8,849.0,4.0,Fixed Speed Compressor,
+732,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+733,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+734,Haier,240.0,Frost Free, Double Door,2.0,"24,999","36,700",31 ,4.5,52.0,1.0,Inverter,Built-in Stabilizer
+735,Haier,237.0,Frost Free, Double Door,2.0,"25,900","37,800",31 ,4.6,612.0,1.0,Inverter,Built-in Stabilizer
+736,Haier,205.0,Direct Cool, Single Door,3.0,"17,490","25,990",32 ,4.3,3559.0,29.0,Normal Compressor,Built-in Stabilizer
+737,Whirlpool,192.0,Direct Cool, Single Door,3.0,"18,424","21,950",16 ,4.3,367.0,3.0,Digital Inverter,Built-in Stabilizer
+738,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+739,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+740,Whirlpool,192.0,Direct Cool, Single Door,4.0,"16,350","21,999",25 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+741,Whirlpool,235.0,Frost Free, Double Door,2.0,"22,590","25,800",12 ,4.1,1249.0,13.0,Rotary Compressor,Built-in Stabilizer
+742,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+743,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+744,Whirlpool,,Frost Free, Double Door,3.0,"25,990","36,350",28 ,4.0,41109.0,74.0,Reciprocating Compressor,Built-in Stabilizer
+745,Whirlpool,192.0,Direct Cool, Single Door,3.0,,,,4.3,33669.0,358.0,Non Inverter Compressor,Built-in Stabilizer
+746,SAMSUNG,189.0,Direct Cool, Single Door,5.0,"17,759","24,999",28 ,4.6,611.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+747,SAMSUNG,530.0,Frost Free, Double Door,1.0,"64,990","94,990",31 ,4.3,3652.0,52.0,Digital Inverter Compressor,Built-in Stabilizer
+748,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+749,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+750,SAMSUNG,236.0,Frost Free, Double Door,2.0,"27,700","37,990",27 ,3.9,918.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+751,Voltas,470.0,Frost Free, Double Door,3.0,"46,234","64,690",28 ,,,,Inverter Compressor,Built-in Stabilizer
+752,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+753,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+754,loyd,280.0,Frost Free, Double Door,2.0,"32,990","47,490",30 ,,,,Inverter Compressor,Built-in Stabilizer
+755,Godrej,233.0,Frost Free, Double Door,2.0,"22,900","31,550",27 ,,,,Inverter Compressor,Built-in Stabilizer
+756,G,655.0,Frost Free,,,"84,990","1,50,699",43 ,4.0,44.0,0.0,Smart Inverter Compressor,Built-in Stabilizer
+757,Whirlpool,200.0,Direct Cool, Single Door,3.0,"17,885","20,200",11 ,,,,inear Compressor,Built-in Stabilizer
+758,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+759,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+760,Whirlpool,235.0,Frost Free, Double Door,2.0,"22,590","25,800",12 ,4.1,1249.0,13.0,Rotary Compressor,Built-in Stabilizer
+761,SAMSUNG,183.0,Direct Cool, Single Door,3.0,"20,490","21,999",6 ,4.3,311.0,1.0,Digital Inverter Compressor,Built-in Stabilizer
+762,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+763,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+764,SAMSUNG,198.0,Direct Cool, Single Door,5.0,"17,700","20,990",15 ,4.4,43118.0,333.0,Digital Inverter Compressor,Built-in Stabilizer
+765,Midea,661.0,Frost Free,,,"71,990","1,14,990",37 ,4.4,411.0,3.0,DC Inverter Compressor,Built-in Stabilizer
+766,Midea,661.0,Frost Free,,,"71,990","1,09,990",34 ,5.0,56.0,1.0,DC Inverter Compressor,Built-in Stabilizer
+767,G,190.0,Direct Cool, Single Door,3.0,"19,621","21,247",7 ,4.3,320.0,2.0,Conventional Compressor,Built-in Stabilizer
+768,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+769,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+770,loyd,310.0,Frost Free, Double Door,2.0,"36,590","51,990",29 ,,,,Inverter Compressor,Built-in Stabilizer
+771,Whirlpool,184.0,Direct Cool, Single Door,2.0,"17,690","17,900",1 ,4.3,31087.0,91.0,Normal Compressor,Built-in Stabilizer
+772,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+773,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+774,Haier,630.0,Frost Free, Single Door,,"76,990","1,45,000",46 ,4.4,448.0,5.0,Normal Compressor,Built-in Stabilizer
+775,SAMSUNG,189.0,Direct Cool, Single Door,5.0,"18,900","24,999",24 ,4.3,3131.0,9.0,Digital Inverter Compressor,Built-in Stabilizer
+776,Whirlpool,190.0,Direct Cool, Single Door,4.0,"17,250","22,200",22 ,4.3,38873.0,998.0,Inverter Compressor,Built-in Stabilizer
+777,Voltas,183.0,Direct Cool, Single Door,5.0,"15,490","30,890",49 ,4.3,37540.0,493.0,Reciprocating Compressor,Built-in Stabilizer
+778,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+779,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+780,loyd,188.0,Direct Cool, Single Door,2.0,"14,390","18,690",23 ,4.3,334.0,3.0,Fixed speed,Built-in Stabilizer
+781,G,475.0,Frost Free, Double Door,1.0,"65,390","81,799",20 ,,,,Smart Inverter,Built-in Stabilizer
+782,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+783,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+784,Godrej,233.0,Frost Free, Double Door,2.0,"24,599","32,000",23 ,3.9,99.0,1.0,Digital Inverter,Built-in Stabilizer
+785,Whirlpool,184.0,Direct Cool, Single Door,2.0,"15,900","20,700",23 ,4.2,210.0,1.0,DC Inverter Compressor,Built-in Stabilizer
+786,Panasonic,197.0,Direct Cool, Single Door,2.0,"13,999","16,900",17 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+787,G,694.0,Frost Free,,,"84,990","1,32,199",35 ,,,,Smart Inverter Compressor,Built-in Stabilizer
+788,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+789,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+790,Haier,190.0,Direct Cool, Single Door,5.0,"18,200","24,490",25 ,4.3,37.0,0.0,Reciprocate,Built-in Stabilizer
+791,iebherr,222.0,Direct Cool, Single Door,4.0,"23,490","28,490",17 ,4.4,4201.0,25.0,Reciprocating,Built-in Stabilizer
+792,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+793,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+794,Godrej,185.0,Direct Cool, Single Door,5.0,"19,375","25,290",23 ,,,,Inverter,Built-in Stabilizer
+795,Panasonic,292.0,Frost Free, Double Door,2.0,"32,620","36,200",9 ,,,,Inverter Compressor,Built-in Stabilizer
+796,Kelvinator,187.0,Direct Cool, Single Door,2.0,"16,888","21,690",22 ,4.7,77.0,0.0,Normal,Built-in Stabilizer
+797,G,185.0,Direct Cool, Single Door,3.0,"16,990","22,299",23 ,4.6,616.0,1.0,Smart Inverter Compressor,Built-in Stabilizer
+798,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+799,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+800,Godrej,192.0,Direct Cool, Single Door,2.0,"15,754","21,000",24 ,,,,Reciprocating Compressor,Built-in Stabilizer
+801,Haier,235.0,Direct Cool, Single Door,2.0,"18,790","24,790",24 ,3.9,917.0,1.0,Normal Compressor,Built-in Stabilizer
+802,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+803,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+804,G,185.0,Direct Cool, Single Door,5.0,"17,490","24,299",28 ,,,,Smart Inverter Compressor,Built-in Stabilizer
+805,SAMSUNG,189.0,Direct Cool, Single Door,5.0,"22,500","24,999",9 ,4.5,51362.0,146.0,Digital Inverter Compressor,Built-in Stabilizer
+806,SAMSUNG,580.0,Frost Free, French Door,,"85,990","1,25,000",31 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+807,loyd,310.0,Frost Free, Double Door,3.0,"33,990","53,490",36 ,3.9,918.0,4.0,Inverter,Built-in Stabilizer
+808,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+809,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+810,Haier,185.0,Direct Cool, Single Door,2.0,,,,4.4,423.0,2.0,Normal,Built-in Stabilizer
+811,Godrej,205.0,Direct Cool, Single Door,3.0,"17,555","24,390",28 ,,,,Inverter,Built-in Stabilizer
+812,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+813,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+814,G,668.0,Frost Free,,,"1,59,990","1,88,990",15 ,3.8,813.0,1.0,Inverter inear Compressor,
+815,iebherr,472.0,Frost Free, Double Door,2.0,"48,490","67,230",27 ,3.9,911.0,1.0,Nextgen 8 Step Inverter Compressor,Built-in Stabilizer
+816,Godrej,180.0,Direct Cool, Single Door,2.0,"13,769","19,800",30 ,,,,Normal Compressor,Built-in Stabilizer
+817,Haier,185.0,Direct Cool, Single Door,5.0,"21,300","27,990",23 ,4.8,836.0,3.0,Inverter,Built-in Stabilizer
+818,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+819,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+820,Godrej,185.0,Direct Cool, Single Door,2.0,"14,895","18,900",21 ,5.0,53.0,0.0,Reciprocating,
+821,Haier,630.0,Frost Free, Single Door,,"69,990","1,31,900",46 ,4.4,448.0,5.0,Normal Compressor,Built-in Stabilizer
+822,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+823,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+824,SAMSUNG,223.0,Direct Cool, Single Door,3.0,"19,800","24,999",20 ,4.2,260.0,6.0,Digital Inverter Compressor,Built-in Stabilizer
+825,SAMSUNG,256.0,Frost Free, Double Door,3.0,"34,989","45,990",23 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+826,BOSCH,332.0,Frost Free, Triple Door,,"40,999","58,190",29 ,4.3,3119.0,8.0,Vario Inverter Compressor,
+827,SAMSUNG,246.0,Direct Cool, Single Door,3.0,"22,900","28,999",21 ,3.5,56.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+828,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+829,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+830,Whirlpool,235.0,Frost Free, Double Door,2.0,"30,500","36,800",17 ,5.0,53.0,0.0,Intellisense Inverter,Built-in Stabilizer
+831,Godrej,253.0,Frost Free, Double Door,2.0,,,,4.3,39008.0,880.0,Inverter Compressor,Built-in Stabilizer
+832,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+833,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+834,BOSCH,263.0,Frost Free, Double Door,3.0,"29,990","41,590",27 ,4.4,4483.0,68.0,Inverter,Built-in Stabilizer
+835,SAMSUNG,530.0,Frost Free, Double Door,1.0,"94,990",,,,,,Digital Inverter Compressor,Built-in Stabilizer
+836,Haier,175.0,Direct Cool, Single Door,2.0,"13,789","16,490",16 ,4.2,225.0,1.0,Normal,Built-in Stabilizer
+837,Panasonic,237.0,Frost Free, Double Door,2.0,"23,030","30,990",25 ,,,,Inverter Compressor,Built-in Stabilizer
+838,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+839,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+840,iebherr,350.0,Frost Free, Double Door,2.0,"39,290","57,910",32 ,4.6,612.0,3.0,Nextgen 8 Step Inverter Compressor,Built-in Stabilizer
+841,IFB,285.0,Frost Free, Double Door,2.0,"33,500","49,150",31 ,,,,Inverter Compressor,Built-in Stabilizer
+842,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+843,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+844,Whirlpool,231.0,Frost Free, Double Door,2.0,"32,800","37,500",12 ,4.0,49.0,1.0,Digital Inverter,Built-in Stabilizer
+845,G,185.0,Direct Cool, Single Door,2.0,"16,500","18,800",12 ,,,,SMART INVERTER COMPRESSOR,Built-in Stabilizer
+846,G,185.0,Direct Cool, Single Door,3.0,"18,899",,,3.8,811.0,0.0,Conventional Compressor,Built-in Stabilizer
+847,Godrej,180.0,Direct Cool, Single Door,2.0,"14,579","19,500",25 ,3.7,76.0,0.0,Fixed Speed Compressor,
+848,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+849,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+850,Haier,328.0,Frost Free, Double Door,3.0,"44,639","62,990",29 ,3.7,73.0,1.0,Inverter,Built-in Stabilizer
+851,SAMSUNG,183.0,Frost Free, Single Door,3.0,"18,692","20,999",10 ,4.0,414.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+852,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+853,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+854,Godrej,185.0,Direct Cool, Single Door,5.0,"18,948","25,090",24 ,,,,Inverter compressor,Built-in Stabilizer
+855,Whirlpool,192.0,Direct Cool, Single Door,3.0,"18,990","24,200",21 ,,,,Non Inverter,Built-in Stabilizer
+856,loyd,310.0,Frost Free, Double Door,2.0,"31,990","45,090",29 ,,,,Inverter Compressor,Built-in Stabilizer
+857,CRUISE,45.0,Frost Free, Single Door,2.0,"9,390","10,900",13 ,,,,Hermetic Compressor,
+858,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+859,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+860,BOSCH,332.0,Frost Free, Triple Door,,"39,989","58,190",31 ,4.3,3119.0,8.0,Vario Inverter Compressor,
+861,SAMSUNG,653.0,Frost Free,,3.0,"81,990","1,35,990",39 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+862,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+863,CANDY,175.0,Direct Cool, Single Door,2.0,"10,490","13,990",25 ,4.3,313370.0,1370.0,Reciprocatory Compressor,Built-in Stabilizer
+864,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+865,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+866,loyd,200.0,Direct Cool, Single Door,2.0,"15,331","17,490",12 ,4.1,129.0,3.0,Reciprocating Compressor,Built-in Stabilizer
+867,SAMSUNG,189.0,Direct Cool, Single Door,5.0,"17,990","24,999",28 ,4.1,17.0,0.0,Digital Inverter Compressor,Built-in Stabilizer
+868,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+869,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+870,Voltas,175.0,Direct Cool, Single Door,1.0,"15,344","24,090",36 ,,,,Reciprocating Compressor,Built-in Stabilizer
+871,loyd,178.0,Direct Cool, Single Door,2.0,"13,990","16,990",17 ,,,,Fixed Speed,Built-in Stabilizer
+872,G,204.0,Direct Cool, Single Door,4.0,"19,700","26,399",25 ,,,,Smart Inverter Compressor,Built-in Stabilizer
+873,SAMSUNG,236.0,Frost Free, Double Door,2.0,"24,899","32,990",24 ,4.1,128.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+874,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+875,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+876,Voltas,185.0,Direct Cool, Single Door,3.0,"15,499","27,090",42 ,4.2,25.0,0.0,Reciprocating Compressor,Built-in Stabilizer
+877,G,322.0,Frost Free, Double Door,3.0,"47,620","55,099",13 ,,,,Smart Inverter Compressor,Built-in Stabilizer
+878,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+879,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+880,Kelvinator,187.0,Direct Cool, Single Door,2.0,"16,990","22,390",24 ,,,,Normal,
+881,Whirlpool,192.0,Direct Cool, Single Door,4.0,"18,400","22,500",18 ,2.7,73.0,0.0,Inverter,Built-in Stabilizer
+882,loyd,280.0,Frost Free, Double Door,2.0,"31,090","44,990",30 ,,,,Inverter Compressor,Built-in Stabilizer
+883,Haier,190.0,Direct Cool, Single Door,2.0,"14,579","22,590",35 ,,,,Normal Compressor,Built-in Stabilizer
+884,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+885,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+886,IFB,197.0,Direct Cool, Single Door,3.0,"19,370","24,900",22 ,,,,Fixed Speed,Built-in Stabilizer
+887,SAMSUNG,551.0,Frost Free, Double Door,2.0,"71,990","82,990",13 ,,,,Digital Inverter,
+888,CANDY,165.0,Direct Cool, Single Door,1.0,"9,990","13,490",25 ,4.1,14100.0,264.0,Normal Compressor,Built-in Stabilizer
+889,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,490","40,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+890,Godrej,180.0,Direct Cool, Single Door,3.0,"17,399","22,500",22 ,,,,Reciprocate,Built-in Stabilizer
+891,Haier,185.0,Direct Cool, Single Door,2.0,"20,000","20,490",2 ,4.4,4591.0,34.0,Normal Compressor,Built-in Stabilizer
+892,SAMSUNG,301.0,Frost Free, Double Door,2.0,"38,290","53,990",29 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+893,Haier,630.0,Frost Free,,,"73,500","1,33,900",45 ,,,,Inverter,
+894,SAMSUNG,301.0,Frost Free, Double Door,3.0,"35,490","54,990",35 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+895,Whirlpool,184.0,Direct Cool, Single Door,2.0,"11,990","15,400",22 ,4.3,316308.0,870.0,Normal Compressor,Built-in Stabilizer
+896,Kelvinator,252.0,Frost Free, Double Door,2.0,"22,690","31,490",27 ,,,,Normal,
+897,Haier,185.0,Direct Cool, Single Door,2.0,"22,948",,,4.3,321.0,0.0,Digital Inverter,Built-in Stabilizer
+898,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,700",19 ,4.3,321371.0,1303.0,Reciprocating Compressor,Built-in Stabilizer
+899,SAMSUNG,236.0,Frost Free, Double Door,3.0,"26,990","41,990",35 ,4.4,423708.0,1690.0,Digital Inverter Compressor,Built-in Stabilizer
+900,G,240.0,Frost Free, Double Door,2.0,"29,999","34,990",14 ,,,,Smart Inverter Compressor,Built-in Stabilizer
+901,Godrej,185.0,Direct Cool, Single Door,3.0,"16,895","23,000",26 ,,,,Inverter Compressor,Built-in Stabilizer
+902,G,185.0,Direct Cool, Single Door,1.0,"14,900","16,999",12 ,,,,Conventional Compressor,Built-in Stabilizer
+903,SAMSUNG,215.0,Direct Cool, Single Door,5.0,"23,300","26,999",13 ,4.4,4132.0,2.0,Digital Inverter Compressor,Built-in Stabilizer
+904,Whirlpool,184.0,Direct Cool, Single Door,2.0,"14,190","17,400",18 ,4.3,321371.0,1303.0,Normal Compressor,Built-in Stabilizer
+905,Haier,628.0,Frost Free,,,"94,990","1,72,400",44 ,4.6,631.0,1.0,Inverter Compressor,Built-in Stabilizer
+906,Godrej,192.0,Direct Cool, Single Door,3.0,"15,639","21,990",28 ,,,,Reciprocating,Built-in Stabilizer
+907,SAMSUNG,702.0,Direct Cool, French Door,,"2,99,990","3,30,000",9 ,,,,Digital Inverter Compressor,Built-in Stabilizer
+908,Godrej,244.0,Frost Free, Double Door,4.0,"24,990","39,990",37 ,4.2,2498.0,42.0,Inverter Compressor,Built-in Stabilizer
+909,SAMSUNG,419.0,Frost Free, Double Door,3.0,"49,990","71,990",30 ,4.3,310223.0,716.0,Digital Inverter Compressor,Built-in Stabilizer
+910,Godrej,180.0,Direct Cool, Single Door,3.0,"15,639","21,990",28 ,,,,Reciprocating,Built-in Stabilizer
+911,BOSCH,636.0,Frost Free,,,"1,69,290","2,38,000",28 ,2.0,23.0,0.0,Normal Compressor,
